@@ -17,6 +17,17 @@ __pycache__/
 # Notebook checkpoints
 .ipynb_checkpoints/
 
+# Caché de pytest
+.pytest_cache/
+
+# Material de trabajo / exploración — NO forma parte del entregable
+Otros/
+Prueba\ Tecnica\ Cientifico\ de\ Datos.pdf
+diccionario_datos.md
+PLAN_MAESTRO.md
+eda*.py
+repair_demo.py
+
 # Salidas de inferencia
 predicciones*.csv
 *.out.csv

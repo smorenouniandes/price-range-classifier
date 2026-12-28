@@ -143,5 +143,5 @@ Esa es la ruta por defecto en `config.yaml`. Si usas otra, pásala con `--data` 
 ## Pruebas
 
 ```bash
-uv run pytest -q
+uv run python -m pytest -q
 ```
