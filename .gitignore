@@ -1,0 +1,25 @@
+# Datos — NO versionar el dataset de la prueba
+data/*
+!data/.gitkeep
+
+# Artefactos de modelo
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+
+# Entorno
+.venv/
+__pycache__/
+*.py[cod]
+.python-version
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Salidas de inferencia
+predicciones*.csv
+*.out.csv
+
+# Sistema
+.DS_Store
